@@ -26,7 +26,7 @@ body {
     align-items: center;
 }
 
-/* Positioning the numbers in a circle */
+
 .numbers span {
     position: absolute;
     inset: 15px;
@@ -63,7 +63,7 @@ body {
     width: 6px;
     height: 60px;
     background: #fff;
-    /* White hour hand */
+    
     z-index: 3;
 }
 
@@ -71,7 +71,7 @@ body {
     width: 4px;
     height: 85px;
     background: #0084ff;
-    /* Blue minute hand */
+   
     z-index: 2;
 }
 
@@ -79,6 +79,6 @@ body {
     width: 2px;
     height: 100px;
     background: #ff004c;
-    /* Red second hand */
+
     z-index: 1;
 }
