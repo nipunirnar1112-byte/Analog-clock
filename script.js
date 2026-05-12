@@ -14,8 +14,8 @@ function updateClock() {
     document.getElementById('hour').style.transform = `translateX(-50%) rotate(${hourDeg}deg)`;
 }
 
-// Update every second
+
 setInterval(updateClock, 1000);
 
-// Initialize immediately
+
 updateClock();
